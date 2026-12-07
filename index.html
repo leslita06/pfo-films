@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PFO Africa · Films</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1D377E;--night:#14213F;--gold:#C9A45C;--cream:#F7F5F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--night);font-family:Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{background:var(--night);color:#fff;padding:28px clamp(20px,5vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:3px solid var(--gold)}
+header img{height:44px}
+header span{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+main{max-width:1240px;margin:0 auto;padding:56px clamp(20px,5vw,72px) 80px}
+h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(36px,5vw,60px);color:var(--navy);line-height:1.05}
+h1 em{color:#B08D57}
+.lead{margin-top:14px;font-size:16px;line-height:1.6;color:rgba(20,33,63,.75);max-width:720px}
+section{margin-top:64px}
+.k{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#B08D57;font-weight:700}
+h2{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(28px,3.4vw,40px);color:var(--navy);margin:8px 0 6px}
+.meta{font-size:14px;color:rgba(20,33,63,.7)}
+.tabs{display:inline-flex;margin:22px 0 18px;border:1.5px solid var(--navy);border-radius:999px;overflow:hidden}
+.tabs button{border:0;background:transparent;padding:11px 20px;font:600 13px Montserrat;letter-spacing:.06em;color:var(--navy);cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff}
+.player{background:var(--night);border-radius:6px;overflow:hidden;display:flex;justify-content:center;box-shadow:0 24px 60px -30px rgba(20,33,63,.6)}
+.player video{display:block;width:100%;max-height:78vh;background:#000}
+.player.v video{width:auto;max-width:100%;height:78vh;max-height:860px}
+.dl{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+.dl a{font:600 13px Montserrat;color:var(--navy);text-decoration:none;border:1.5px solid rgba(29,55,126,.25);padding:10px 16px;border-radius:999px}
+.dl a:hover{border-color:var(--navy)}
+footer{border-top:1px solid rgba(29,55,126,.15);padding:28px clamp(20px,5vw,72px);font-size:13px;color:rgba(20,33,63,.6);text-align:center}
+@media(max-width:640px){.player.v video{height:auto;width:100%;max-height:none}.tabs button{padding:10px 14px}}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.reel{margin:0}.reel video{width:100%;aspect-ratio:9/16;background:#14213F;display:block;border-radius:6px;object-fit:cover}
+.reel figcaption{padding:12px 2px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:rgba(20,33,63,.7)}
+.reel b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:20px;color:#1D377E}
+.reel a{color:#1D377E;font-weight:600;margin-top:4px}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body>
+<header><img src="logo-pfo-blanc.png" alt="PFO Africa"><span>Films</span></header>
+<main>
+<h1>Bâtir <em>l’Afrique de demain</em></h1>
+<p class="lead">Le groupe PFO Africa en chiffres, PFO Immobilier, et un reel vertical pour quatre filiales. Les films existent en horizontal (écran, site, présentation) et en vertical (téléphone, stories).</p>
+<section data-film="groupe"><div class="k">Le groupe</div><h2>PFO Africa</h2><p class="meta">30 secondes · 1 600 km de routes, 258 000 m² construits, 6 filiales, 4 pays</p>
+<div class="tabs"><button class="on" data-src="v/groupe-16x9/index.m3u8" data-poster="v/groupe-16x9.jpg" data-o="h">Horizontal 16:9</button><button class="" data-src="v/groupe-9x16/index.m3u8" data-poster="v/groupe-9x16.jpg" data-o="v">Vertical 9:16</button></div>
+<div class="player"><video controls playsinline preload="metadata" poster="v/groupe-16x9.jpg" data-src="v/groupe-16x9/index.m3u8"></video></div>
+<div class="dl"><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Africa_Groupe_30s_16x9_1920x1080.mp4" target="_blank" rel="noopener">Télécharger · Horizontal 16:9</a><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Africa_Groupe_30s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger · Vertical 9:16</a></div></section>
+<section data-film="immo"><div class="k">La foncière</div><h2>PFO Immobilier</h2><p class="meta">20 secondes · du programme à la gestion locative, 600 000 m² de foncier, 25 actifs</p>
+<div class="tabs"><button class="on" data-src="v/immo-16x9/index.m3u8" data-poster="v/immo-16x9.jpg" data-o="h">Horizontal 16:9</button><button class="" data-src="v/immo-9x16/index.m3u8" data-poster="v/immo-9x16.jpg" data-o="v">Vertical 9:16</button></div>
+<div class="player"><video controls playsinline preload="metadata" poster="v/immo-16x9.jpg" data-src="v/immo-16x9/index.m3u8"></video></div>
+<div class="dl"><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Immobilier_20s_16x9_1920x1080.mp4" target="_blank" rel="noopener">Télécharger · Horizontal 16:9</a><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Immobilier_20s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger · Vertical 9:16</a></div></section>
+<section><div class="k">Les filiales</div><h2>Reels verticaux</h2><p class="meta">12,5 secondes chacun · format téléphone 9:16 · sous-titres incrustés</p>
+<div class="reels"><figure class="reel"><video controls playsinline preload="metadata" poster="v/construction.jpg" data-src="v/construction/index.m3u8"></video>
+<figcaption><b>PFO Construction</b><span>Routes · 1 600 km</span><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Construction_reel_12s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger</a></figcaption></figure><figure class="reel"><video controls playsinline preload="metadata" poster="v/siee.jpg" data-src="v/siee/index.m3u8"></video>
+<figcaption><b>SIEE</b><span>Eau potable · 3 usines</span><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/SIEE_reel_12s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger</a></figcaption></figure><figure class="reel"><video controls playsinline preload="metadata" poster="v/energies.jpg" data-src="v/energies/index.m3u8"></video>
+<figcaption><b>PFO Énergies</b><span>Solaire · Ferké Solar 52 MWc</span><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/PFO-Energies_reel_12s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger</a></figcaption></figure><figure class="reel"><video controls playsinline preload="metadata" poster="v/ifm.jpg" data-src="v/ifm/index.m3u8"></video>
+<figcaption><b>Ivoire Facility Management</b><span>400 000 m² exploités</span><a href="https://github.com/leslita06/pfo-films/releases/download/films-v1/Ivoire-Facility-Management_reel_12s_9x16_1080x1920.mp4" target="_blank" rel="noopener">Télécharger</a></figcaption></figure></div></section>
+</main>
+<footer>PFO Africa · Côte d’Ivoire · Burkina Faso · Sénégal · Togo · pfoafrica.com</footer>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script>
+const H={};
+function attach(v,src){if(H[v.dataset.k]){H[v.dataset.k].destroy();delete H[v.dataset.k];}
+ if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=src;}
+ else if(window.Hls&&Hls.isSupported()){v.dataset.k=v.dataset.k||Math.random();const h=new Hls({maxBufferLength:20});h.loadSource(src);h.attachMedia(v);H[v.dataset.k]=h;}
+ else{v.src=src;}}
+document.querySelectorAll('video[data-src]').forEach(v=>attach(v,v.dataset.src));
+document.querySelectorAll('[data-film]').forEach(sec=>{
+  const v=sec.querySelector('video'),p=sec.querySelector('.player'),bs=sec.querySelectorAll('.tabs button');
+  bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.classList.toggle('on',x===b));v.pause();v.poster=b.dataset.poster;p.classList.toggle('v',b.dataset.o==='v');attach(v,b.dataset.src);});
+  if(window.matchMedia('(max-width:640px)').matches)bs[1].click();
+});
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause();})));
+</script>
+</body></html>
